@@ -1,0 +1,28 @@
+# Research taxonomy
+
+Classify each paper along four independent axes: **learning target**, **training and reuse**, **scientific constraints**, and **evaluation regime**. Architecture and application are searchable tags. A transformer may be an operator, an operator may be physics-informed, and a physics-informed model may be trained from scratch for one system.
+
+| Area | Role and defining question | Boundary and examples |
+|---|---|---|
+| General foundation models | Reuse regime: does broad pretraining support multiple downstream tasks through adaptation or conditioning? | Parameter count and a transformer backbone alone provide no evidence of reuse. See [[bommasani2021]], BERT and GPT-3 in [[LITERATURE_INDEX]]. |
+| Transformers and attention | Architecture: where does information move across tokens? | Attention is content-dependent mixing, usable inside recurrent, transformer, or operator models. See [[vaswani2017]]. |
+| Self-supervised learning and pretraining | Training: which targets are derived from available data, and when are they used? | Masked reconstruction and contrastive learning produce targets from data. Pretraining is a stage and can also use labeled or simulated input–output pairs. See [[he2022]]. |
+| Representation learning | Objective: which features, invariances and latent variables are learned? | Transfer is an empirical test of representation usefulness. Invariance to season or location could erase meaningful hydrologic variation. |
+| Neural operators | Learning target: is the ideal map between functions? | A model trained on arrays needs an explicit sampling or reconstruction interpretation and tests across discretizations. See [[kovachki2023]], [[li2021]] and [[lu2021]]. |
+| Scientific machine learning | Umbrella: how does learning support scientific inference, prediction or computation? | Includes statistical emulators, data assimilation, closure models, inverse inference, and hybrid solvers. |
+| Scientific foundation models | Overlap of scientific ML and broad pretraining with demonstrated downstream reuse | Cross-coefficient transfer within one PDE, transfer across discretization, and transfer across PDE families support different strengths of claim. See [[herde2024]]. |
+| Physics-informed learning | Scientific constraints: where does physical knowledge enter? | Through data generation, architecture, state variables, hard constraints, residual losses or inference corrections. A soft penalty only measures the imposed residual under its evaluation scheme. See [[raissi2019]]. |
+| Earth system foundation models | Domain and reuse: which variables, regimes and tasks share one pretrained system? | Global weather, climate dynamics, atmospheric composition, oceans and land hydrology have different targets and time scales. See [[nguyen2023]] and [[bodnar2025]]. |
+| Hydrological and environmental applications | Application: what process, spatial support and decision are targeted? | Rainfall–runoff prediction, groundwater heads, river–aquifer flux, water quality, and remote-sensing retrieval each require distinct observations and validation. See [[kratzert2019]] and [[wunsch2021]]. |
+| Transfer learning and generalization | Evaluation: what changes between training and deployment, and is adaptation permitted? | Distinguish zero-shot, fixed-budget few-shot, fine-tuning, and retraining. Report in-family interpolation separately from geographic, temporal, resolution, forcing, and process-family shifts. |
+| Uncertainty quantification and inverse problems | Inferential target: what distribution or parameter set can be identified from available data? | Forward predictive uncertainty, inverse posterior uncertainty, and numerical surrogate error measure different things. See [[price2025]] and Stuart in [[LITERATURE_INDEX]]. |
+
+## Mathematical distinctions
+
+- **Operator vs. rollout.** A one-step evolution surrogate learns $\mathcal{S}_{\Delta t}:u_t\mapsto u_{t+\Delta t}$. Repeated application may amplify errors. A map from conductivity, forcing and boundary conditions to a full head field solves a different learning problem. For fixed autonomous dynamics, $\mathcal S_{t+s}=\mathcal S_t\circ\mathcal S_s$; for time-varying forcing use a two-time propagator or include the forcing in state and conditioning.
+- **Representation vs. adaptation.** A pretrained encoder $z=f_\theta(x)$ may provide reusable features. Evidence comes from a downstream metric under matched data and compute, compared with random initialization and domain-specific transfer. A single pooled model evaluated on new samples is evidence of generalization under the tested split.
+- **Residual vs. identification.** A small numerically evaluated PDE residual may coexist with wrong boundaries, fluxes, or parameters. For $y=\mathcal{H}(\mathcal G(m))+\epsilon$, $\mathcal{H}$ samples observations and $\mathcal G$ propagates parameters. Sparse $\mathcal H$ can make $\mathcal{H}\circ\mathcal G$ many-to-one even with an accurate forward solver.
+- **Simulation vs. observation shift.** Synthetic pretraining covers the simulator’s equations and parameter prior. A field deployment introduces measurement support, missingness, boundary uncertainty and structural discrepancy. Evaluate these explicitly.
+- **Deterministic vs. probabilistic validity.** RMSE evaluates point accuracy. Proper scores such as CRPS evaluate forecast distributions jointly for calibration and sharpness. Evaluate spatial dependence and extremes separately when they determine the decision.
+
+Start with [[LITERATURE_INDEX]], then use [[LEARNING_ROADMAP]] for dependencies and [[RESEARCH_FRONTIERS]] for testable claims.

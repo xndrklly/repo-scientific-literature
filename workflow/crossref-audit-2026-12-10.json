@@ -1,0 +1,689 @@
+[
+  {
+    "key": "lecun2015",
+    "source": "https://api.crossref.org/works/10.1038/nature14539",
+    "title": "Deep learning",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 3,
+    "local_author_count": 3,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2015,
+        5,
+        27
+      ],
+      "published-online": [
+        2015,
+        5,
+        27
+      ],
+      "published-print": [
+        2015,
+        5,
+        28
+      ],
+      "issued": [
+        2015,
+        5,
+        27
+      ]
+    },
+    "venue": [
+      "Nature"
+    ],
+    "volume": "521",
+    "issue": "7553",
+    "pages": "436-444",
+    "type": "journal-article"
+  },
+  {
+    "key": "hinton2006",
+    "source": "https://api.crossref.org/works/10.1126/science.1127647",
+    "title": "Reducing the Dimensionality of Data with Neural Networks",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 2,
+    "local_author_count": 2,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2006,
+        7,
+        28
+      ],
+      "published-print": [
+        2006,
+        7,
+        28
+      ],
+      "issued": [
+        2006,
+        7,
+        28
+      ]
+    },
+    "venue": [
+      "Science"
+    ],
+    "volume": "313",
+    "issue": "5786",
+    "pages": "504-507",
+    "type": "journal-article"
+  },
+  {
+    "key": "devlin2019",
+    "source": "https://api.crossref.org/works/10.18653/v1/N19-1423",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 4,
+    "local_author_count": 4,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2019
+      ],
+      "published-print": [
+        2019
+      ],
+      "issued": [
+        2019
+      ]
+    },
+    "venue": [
+      "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "4171-4186",
+    "type": "proceedings-article"
+  },
+  {
+    "key": "hoffmann2022",
+    "source": "https://api.crossref.org/works/10.52202/068431-2176",
+    "title": "Training Compute-Optimal Large Language Models",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 22,
+    "local_author_count": 22,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2022
+      ],
+      "published-print": [
+        2022
+      ],
+      "issued": [
+        2022
+      ]
+    },
+    "venue": [
+      "Advances in Neural Information Processing Systems 35"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "30016-30030",
+    "type": "proceedings-article"
+  },
+  {
+    "key": "pan2010",
+    "source": "https://api.crossref.org/works/10.1109/TKDE.2009.191",
+    "title": "A Survey on Transfer Learning",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 2,
+    "local_author_count": 2,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2010,
+        10
+      ],
+      "published-print": [
+        2010,
+        10
+      ],
+      "issued": [
+        2010,
+        10
+      ]
+    },
+    "venue": [
+      "IEEE Transactions on Knowledge and Data Engineering"
+    ],
+    "volume": "22",
+    "issue": "10",
+    "pages": "1345-1359",
+    "type": "journal-article"
+  },
+  {
+    "key": "karniadakis2021",
+    "source": "https://api.crossref.org/works/10.1038/s42254-021-00314-5",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "raissi2019",
+    "source": "https://api.crossref.org/works/10.1016/j.jcp.2018.10.045",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "cooley1965",
+    "source": "https://api.crossref.org/works/10.1090/S0025-5718-1965-0178586-1",
+    "title": "An algorithm for the machine calculation of complex Fourier series",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 2,
+    "local_author_count": 2,
+    "year_match": true,
+    "dates": {
+      "published": [
+        1965
+      ],
+      "published-print": [
+        1965
+      ],
+      "issued": [
+        1965
+      ]
+    },
+    "venue": [
+      "Mathematics of Computation"
+    ],
+    "volume": "19",
+    "issue": "90",
+    "pages": "297-301",
+    "type": "journal-article"
+  },
+  {
+    "key": "chen1995",
+    "source": "https://api.crossref.org/works/10.1109/72.392253",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "lu2021",
+    "source": "https://api.crossref.org/works/10.1038/s42256-021-00302-5",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "li2024",
+    "source": "https://api.crossref.org/works/10.1145/3648506",
+    "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 8,
+    "local_author_count": 8,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2024,
+        5,
+        20
+      ],
+      "published-online": [
+        2024,
+        5,
+        20
+      ],
+      "published-print": [
+        2024,
+        9,
+        30
+      ],
+      "issued": [
+        2024,
+        5,
+        20
+      ]
+    },
+    "venue": [
+      "ACM / IMS Journal of Data Science"
+    ],
+    "volume": "1",
+    "issue": "3",
+    "pages": "1-27",
+    "type": "journal-article"
+  },
+  {
+    "key": "takamoto2022",
+    "source": "https://api.crossref.org/works/10.52202/068431-0117",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "herde2024",
+    "source": "https://api.crossref.org/works/10.52202/079017-2311",
+    "title": "Poseidon: Efficient Foundation Models for PDEs",
+    "title_match": true,
+    "author_family_order_match": false,
+    "registry_author_count": 7,
+    "local_author_count": 7,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2024
+      ],
+      "published-print": [
+        2024
+      ],
+      "issued": [
+        2024
+      ]
+    },
+    "venue": [
+      "Advances in Neural Information Processing Systems 37"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "72525-72624",
+    "type": "proceedings-article"
+  },
+  {
+    "key": "ohana2024",
+    "source": "https://api.crossref.org/works/10.52202/079017-1430",
+    "title": "The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 26,
+    "local_author_count": 26,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2024
+      ],
+      "published-print": [
+        2024
+      ],
+      "issued": [
+        2024
+      ]
+    },
+    "venue": [
+      "Advances in Neural Information Processing Systems 37"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "44989-45037",
+    "type": "proceedings-article"
+  },
+  {
+    "key": "lam2023",
+    "source": "https://api.crossref.org/works/10.1126/science.adi2336",
+    "title": "Learning skillful medium-range global weather forecasting",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 18,
+    "local_author_count": 18,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2023,
+        12,
+        22
+      ],
+      "published-print": [
+        2023,
+        12,
+        22
+      ],
+      "issued": [
+        2023,
+        12,
+        22
+      ]
+    },
+    "venue": [
+      "Science"
+    ],
+    "volume": "382",
+    "issue": "6677",
+    "pages": "1416-1421",
+    "type": "journal-article"
+  },
+  {
+    "key": "bodnar2025",
+    "source": "https://api.crossref.org/works/10.1038/s41586-025-09005-y",
+    "title": "A foundation model for the Earth system",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 18,
+    "local_author_count": 18,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2025,
+        5,
+        21
+      ],
+      "published-online": [
+        2025,
+        5,
+        21
+      ],
+      "published-print": [
+        2025,
+        5,
+        29
+      ],
+      "issued": [
+        2025,
+        5,
+        21
+      ]
+    },
+    "venue": [
+      "Nature"
+    ],
+    "volume": "641",
+    "issue": "8065",
+    "pages": "1180-1187",
+    "type": "journal-article"
+  },
+  {
+    "key": "price2025",
+    "source": "https://api.crossref.org/works/10.1038/s41586-024-08252-9",
+    "title": "Probabilistic weather forecasting with machine learning",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 12,
+    "local_author_count": 12,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2024,
+        12,
+        4
+      ],
+      "published-online": [
+        2024,
+        12,
+        4
+      ],
+      "published-print": [
+        2025,
+        1,
+        2
+      ],
+      "issued": [
+        2024,
+        12,
+        4
+      ]
+    },
+    "venue": [
+      "Nature"
+    ],
+    "volume": "637",
+    "issue": "8044",
+    "pages": "84-90",
+    "type": "journal-article"
+  },
+  {
+    "key": "hersbach2020",
+    "source": "https://api.crossref.org/works/10.1002/qj.3803",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "kratzert2019",
+    "source": "https://api.crossref.org/works/10.5194/hess-23-5089-2019",
+    "title": "Towards learning universal, regional, and local hydrological behaviors via machine learning applied to large-sample datasets",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 6,
+    "local_author_count": 6,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2019,
+        12,
+        17
+      ],
+      "published-online": [
+        2019,
+        12,
+        17
+      ],
+      "issued": [
+        2019,
+        12,
+        17
+      ]
+    },
+    "venue": [
+      "Hydrology and Earth System Sciences"
+    ],
+    "volume": "23",
+    "issue": "12",
+    "pages": "5089-5110",
+    "type": "journal-article"
+  },
+  {
+    "key": "addor2017",
+    "source": "https://api.crossref.org/works/10.5194/hess-21-5293-2017",
+    "title": "The CAMELS data set: catchment attributes and meteorology for large-sample studies",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 4,
+    "local_author_count": 4,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2017,
+        10,
+        20
+      ],
+      "published-online": [
+        2017,
+        10,
+        20
+      ],
+      "issued": [
+        2017,
+        10,
+        20
+      ]
+    },
+    "venue": [
+      "Hydrology and Earth System Sciences"
+    ],
+    "volume": "21",
+    "issue": "10",
+    "pages": "5293-5313",
+    "type": "journal-article"
+  },
+  {
+    "key": "nearing2024",
+    "source": "https://api.crossref.org/works/10.1038/s41586-024-07145-1",
+    "title": "Global prediction of extreme floods in ungauged watersheds",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 18,
+    "local_author_count": 18,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2024,
+        3,
+        20
+      ],
+      "published-online": [
+        2024,
+        3,
+        20
+      ],
+      "published-print": [
+        2024,
+        3,
+        21
+      ],
+      "issued": [
+        2024,
+        3,
+        20
+      ]
+    },
+    "venue": [
+      "Nature"
+    ],
+    "volume": "627",
+    "issue": "8004",
+    "pages": "559-563",
+    "type": "journal-article"
+  },
+  {
+    "key": "stuart2010",
+    "source": "https://api.crossref.org/works/10.1017/S0962492910000061",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "gneiting2007",
+    "source": "https://api.crossref.org/works/10.1198/016214506000001437",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "wunsch2021",
+    "source": "https://api.crossref.org/works/10.5194/hess-25-1671-2021",
+    "title": "Groundwater level forecasting with artificial neural networks:  a comparison of long short-term memory (LSTM),  convolutional neural networks (CNNs), and non-linear  autoregressive networks with exogenous input (NARX)",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 3,
+    "local_author_count": 3,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2021,
+        4,
+        1
+      ],
+      "published-online": [
+        2021,
+        4,
+        1
+      ],
+      "issued": [
+        2021,
+        4,
+        1
+      ]
+    },
+    "venue": [
+      "Hydrology and Earth System Sciences"
+    ],
+    "volume": "25",
+    "issue": "3",
+    "pages": "1671-1687",
+    "type": "journal-article"
+  },
+  {
+    "key": "lanthaler2022",
+    "source": "https://api.crossref.org/works/10.1093/imatrm/tnac001",
+    "title": "Error estimates for DeepONets: a deep learning framework in infinite dimensions",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 3,
+    "local_author_count": 3,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2022,
+        1
+      ],
+      "published-online": [
+        2022,
+        3,
+        9
+      ],
+      "published-print": [
+        2022,
+        3,
+        8
+      ],
+      "issued": [
+        2022,
+        1
+      ]
+    },
+    "venue": [
+      "Transactions of Mathematics and Its Applications"
+    ],
+    "volume": "6",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article"
+  },
+  {
+    "key": "langevin2017",
+    "source": "https://api.crossref.org/works/10.3133/tm6A55",
+    "title": "Documentation for the MODFLOW 6 Groundwater Flow Model",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 6,
+    "local_author_count": 6,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2017
+      ],
+      "published-online": [
+        2017
+      ],
+      "issued": [
+        2017
+      ]
+    },
+    "venue": [
+      "Techniques and Methods"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "type": "report-component"
+  },
+  {
+    "key": "multioperator2025",
+    "source": "https://api.crossref.org/works/10.1103/PhysRevE.111.035304",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "earthdata2026",
+    "source": "https://api.crossref.org/works/10.1038/s41597-026-07913-w",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "gwreview2026",
+    "source": "https://api.crossref.org/works/10.1007/s12665-026-12866-9",
+    "error": "curl: (22) The requested URL returned error: 429"
+  },
+  {
+    "key": "lu2022fair",
+    "source": "https://api.crossref.org/works/10.1016/j.cma.2022.114778",
+    "title": "A comprehensive and fair comparison of two neural operators (with practical extensions) based on FAIR data",
+    "title_match": true,
+    "author_family_order_match": true,
+    "registry_author_count": 7,
+    "local_author_count": 7,
+    "year_match": true,
+    "dates": {
+      "published": [
+        2022,
+        4
+      ],
+      "published-print": [
+        2022,
+        4
+      ],
+      "issued": [
+        2022,
+        4
+      ]
+    },
+    "venue": [
+      "Computer Methods in Applied Mechanics and Engineering"
+    ],
+    "volume": "393",
+    "issue": null,
+    "pages": "114778",
+    "type": "journal-article"
+  }
+]

@@ -1,0 +1,1865 @@
+[
+  {
+    "key": "lecun2015",
+    "title": "Deep learning",
+    "authors": "LeCun, Yann and Bengio, Yoshua and Hinton, Geoffrey",
+    "year": 2015,
+    "doi": "10.1038/nature14539",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/nature14539",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/LeCun_2015_DeepLearning.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "author-hosted copy",
+        "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Lecun_2015_DeepLearning.pdf",
+    "sha256": "18b910be375cd8c9358eb8868a65ff4c9cdcea643d62cefdc3d202c133ca5fc2",
+    "bytes": 2083627,
+    "pages": 9,
+    "source_url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf",
+    "version": "author-hosted copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 5963,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "hinton2006",
+    "title": "Reducing the Dimensionality of Data with Neural Networks",
+    "authors": "Hinton, G. E. and Salakhutdinov, R. R.",
+    "year": 2006,
+    "doi": "10.1126/science.1127647",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1126/science.1127647",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/Hinton_2006_DimensionalityReduction.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "author-hosted copy",
+        "url": "https://www.cs.toronto.edu/~hinton/absps/science.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.cs.toronto.edu/~hinton/absps/science.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Hinton_2006_DimensionalityReduction.pdf",
+    "sha256": "49f48dcec7dca681066caf5be2575d21c84ef676fb2ca41773ad2619921e01de",
+    "bytes": 369252,
+    "pages": 4,
+    "source_url": "https://www.cs.toronto.edu/~hinton/absps/science.pdf",
+    "version": "author-hosted copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        1
+      ],
+      "last_page_text_characters": 8706,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "bahdanau2015",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "authors": "Bahdanau, Dzmitry and Cho, Kyunghyun and Bengio, Yoshua",
+    "year": 2015,
+    "doi": null,
+    "arxiv": "1409.0473",
+    "primary_url": "https://arxiv.org/abs/1409.0473",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/Bahdanau_2015_NeuralMachineTranslation.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/1409.0473"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/1409.0473",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Bahdanau_2015_NeuralMachineTranslation.pdf",
+    "sha256": "84801c8410da51b449d379d2fa4939a416123f2c93991077a680f863026022a7",
+    "bytes": 444482,
+    "pages": 15,
+    "source_url": "https://arxiv.org/pdf/1409.0473",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        10
+      ],
+      "last_page_text_characters": 4581,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "1409.0473v7",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "vaswani2017",
+    "title": "Attention Is All You Need",
+    "authors": "Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N. and Kaiser, Lukasz and Polosukhin, Illia",
+    "year": 2017,
+    "doi": null,
+    "arxiv": "1706.03762",
+    "primary_url": "https://papers.nips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+    "topic": "representation",
+    "note": "papers/vaswani2017.md",
+    "target_path": "pdfs/representation/Vaswani_2017_AttentionIsAllYouNeed.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference proceedings",
+        "url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/1706.03762"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Vaswani_2017_AttentionIsAllYouNeed.pdf",
+    "sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+    "bytes": 569417,
+    "pages": 11,
+    "source_url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+    "version": "conference proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        10
+      ],
+      "last_page_text_characters": 2325,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "devlin2019",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": "Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina",
+    "year": 2019,
+    "doi": "10.18653/v1/N19-1423",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.18653/v1/N19-1423",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/Devlin_2019_BERT.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference proceedings",
+        "url": "https://aclanthology.org/N19-1423.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://aclanthology.org/N19-1423.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Devlin_2019_BERT.pdf",
+    "sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "bytes": 786279,
+    "pages": 16,
+    "source_url": "https://aclanthology.org/N19-1423.pdf",
+    "version": "conference proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        10
+      ],
+      "last_page_text_characters": 3110,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "chen2020",
+    "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "authors": "Chen, Ting and Kornblith, Simon and Norouzi, Mohammad and Hinton, Geoffrey",
+    "year": 2020,
+    "doi": null,
+    "arxiv": "2002.05709",
+    "primary_url": "https://proceedings.mlr.press/v119/chen20j.html",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/Chen_2020_SimCLR.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference proceedings",
+        "url": "https://proceedings.mlr.press/v119/chen20j/chen20j.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2002.05709"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://proceedings.mlr.press/v119/chen20j/chen20j.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Chen_2020_SimCLR.pdf",
+    "sha256": "cc620e511bafe8b4b11ca3415f6d7bcf127a05818087bfa49905de3a2e50bc2d",
+    "bytes": 3328680,
+    "pages": 11,
+    "source_url": "https://proceedings.mlr.press/v119/chen20j/chen20j.pdf",
+    "version": "conference proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        9
+      ],
+      "last_page_text_characters": 1519,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "he2022",
+    "title": "Masked Autoencoders Are Scalable Vision Learners",
+    "authors": "He, Kaiming and Chen, Xinlei and Xie, Saining and Li, Yanghao and Dollár, Piotr and Girshick, Ross",
+    "year": 2022,
+    "doi": null,
+    "arxiv": "2111.06377",
+    "primary_url": "https://openaccess.thecvf.com/content/CVPR2022/html/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.html",
+    "topic": "representation",
+    "note": "papers/he2022.md",
+    "target_path": "pdfs/representation/He_2022_MaskedAutoencoders.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference proceedings",
+        "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2111.06377"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/He_2022_MaskedAutoencoders.pdf",
+    "sha256": "81bbc64bc197a64362927010470e46601a0f0311aa4c2014a355dfff0e5b3b6c",
+    "bytes": 1737112,
+    "pages": 10,
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf",
+    "version": "conference proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        9
+      ],
+      "last_page_text_characters": 5360,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "bommasani2021",
+    "title": "On the Opportunities and Risks of Foundation Models",
+    "authors": "Bommasani, Rishi and Hudson, Drew A. and Adeli, Ehsan and Altman, Russ and Arora, Simran and von Arx, Sydney and Bernstein, Michael S. and Bohg, Jeannette and Bosselut, Antoine and Brunskill, Emma and Brynjolfsson, Erik and Buch, Shyamal and Card, Dallas and Castellon, Rodrigo and Chatterji, Niladri and Chen, Annie and Creel, Kathleen and Davis, Jared Quincy and Demszky, Dora and Donahue, Chris and Doumbouya, Moussa and Durmus, Esin and Ermon, Stefano and Etchemendy, John and Ethayarajh, Kawin and Fei-Fei, Li and Finn, Chelsea and Gale, Trevor and Gillespie, Lauren and Goel, Karan and Goodman, Noah and Grossman, Shelby and Guha, Neel and Hashimoto, Tatsunori and Henderson, Peter and Hewitt, John and Ho, Daniel E. and Hong, Jenny and Hsu, Kyle and Huang, Jing and Icard, Thomas and Jain, Saahil and Jurafsky, Dan and Kalluri, Pratyusha and Karamcheti, Siddharth and Keeling, Geoff and Khani, Fereshte and Khattab, Omar and Koh, Pang Wei and Krass, Mark and Krishna, Ranjay and Kuditipudi, Rohith and Kumar, Ananya and Ladhak, Faisal and Lee, Mina and Lee, Tony and Leskovec, Jure and Levent, Isabelle and Li, Xiang Lisa and Li, Xuechen and Ma, Tengyu and Malik, Ali and Manning, Christopher D. and Mirchandani, Suvir and Mitchell, Eric and Munyikwa, Zanele and Nair, Suraj and Narayan, Avanika and Narayanan, Deepak and Newman, Ben and Nie, Allen and Niebles, Juan Carlos and Nilforoshan, Hamed and Nyarko, Julian and Ogut, Giray and Orr, Laurel and Papadimitriou, Isabel and Park, Joon Sung and Piech, Chris and Portelance, Eva and Potts, Christopher and Raghunathan, Aditi and Reich, Rob and Ren, Hongyu and Rong, Frieda and Roohani, Yusuf and Ruiz, Camilo and Ryan, Jack and Ré, Christopher and Sadigh, Dorsa and Sagawa, Shiori and Santhanam, Keshav and Shih, Andy and Srinivasan, Krishnan and Tamkin, Alex and Taori, Rohan and Thomas, Armin W. and Tramèr, Florian and Wang, Rose E. and Wang, William and Wu, Bohan and Wu, Jiajun and Wu, Yuhuai and Xie, Sang Michael and Yasunaga, Michihiro and You, Jiaxuan and Zaharia, Matei and Zhang, Michael and Zhang, Tianyi and Zhang, Xikun and Zhang, Yuhui and Zheng, Lucia and Zhou, Kaitlyn and Liang, Percy",
+    "year": 2021,
+    "doi": null,
+    "arxiv": "2108.07258",
+    "primary_url": "https://arxiv.org/abs/2108.07258",
+    "topic": "foundation-models",
+    "note": "papers/bommasani2021.md",
+    "target_path": "pdfs/foundation-models/Bommasani_2021_FoundationModels.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv v3",
+        "url": "https://arxiv.org/pdf/2108.07258v3"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2108.07258v3",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/foundation-models/Bommasani_2021_FoundationModels.pdf",
+    "sha256": "05e867e3c710a3b0c0e13eb372d013c3511f2ee114bace5ca5c402d6341e92dd",
+    "bytes": 14419820,
+    "pages": 214,
+    "source_url": "https://arxiv.org/pdf/2108.07258v3",
+    "version": "arXiv v3",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        2,
+        161
+      ],
+      "last_page_text_characters": 3488,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2108.07258v3",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "brown2020",
+    "title": "Language Models are Few-Shot Learners",
+    "authors": "Brown, Tom B. and Mann, Benjamin and Ryder, Nick and Subbiah, Melanie and Kaplan, Jared and Dhariwal, Prafulla and Neelakantan, Arvind and Shyam, Pranav and Sastry, Girish and Askell, Amanda and Agarwal, Sandhini and Herbert-Voss, Ariel and Krueger, Gretchen and Henighan, Tom and Child, Rewon and Ramesh, Aditya and Ziegler, Daniel M. and Wu, Jeffrey and Winter, Clemens and Hesse, Christopher and Chen, Mark and Sigler, Eric and Litwin, Mateusz and Gray, Scott and Chess, Benjamin and Clark, Jack and Berner, Christopher and McCandlish, Sam and Radford, Alec and Sutskever, Ilya and Amodei, Dario",
+    "year": 2020,
+    "doi": null,
+    "arxiv": "2005.14165",
+    "primary_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
+    "topic": "foundation-models",
+    "note": null,
+    "target_path": "pdfs/foundation-models/Brown_2020_FewShotLanguageModels.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference proceedings",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2005.14165"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/foundation-models/Brown_2020_FewShotLanguageModels.pdf",
+    "sha256": "5fb1e3b8062688f5023ee63a9641d39c8c86922f2bca98535dcba084af7f719e",
+    "bytes": 1283694,
+    "pages": 25,
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf",
+    "version": "conference proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        20
+      ],
+      "last_page_text_characters": 1776,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "hoffmann2022",
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Hoffmann, Jordan and Borgeaud, Sebastian and Mensch, Arthur and Buchatskaya, Elena and Cai, Trevor and Rutherford, Eliza and Casas, Diego De Las and Hendricks, Lisa Anne and Welbl, Johannes and Clark, Aidan and Hennigan, Thomas and Noland, Eric and Millican, Katherine and Driessche, George Van Den and Damoc, Bogdan and Guy, Aurelia and Osindero, Simon and Simonyan, Karén and Elsen, Erich and Vinyals, Oriol and Rae, Jack and Sifre, Laurent",
+    "year": 2022,
+    "doi": "10.52202/068431-2176",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.52202/068431-2176",
+    "topic": "foundation-models",
+    "note": null,
+    "target_path": "pdfs/foundation-models/Hoffmann_2022_ComputeOptimalLanguageModels.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2203.15556"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2203.15556",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/foundation-models/Hoffmann_2022_ComputeOptimalLanguageModels.pdf",
+    "sha256": "3fd3632a8ef48171bd25282990221d49535d75356192f068b3b2ebe08f2aedd4",
+    "bytes": 6004349,
+    "pages": 36,
+    "source_url": "https://arxiv.org/pdf/2203.15556",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        16
+      ],
+      "last_page_text_characters": 1509,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2203.15556v1",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "pan2010",
+    "title": "A Survey on Transfer Learning",
+    "authors": "Pan, Sinno Jialin and Yang, Qiang",
+    "year": 2010,
+    "doi": "10.1109/TKDE.2009.191",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1109/TKDE.2009.191",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/Pan_2010_TransferLearningSurvey.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "author-hosted manuscript",
+        "url": "https://www.cse.cuhk.edu.hk/~sinnopan/publications/TLsurvey_0822.pdf"
+      },
+      {
+        "version": "author-hosted copy",
+        "url": "https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Pan_2010_TransferLearningSurvey.pdf",
+    "sha256": "8bca2da084e39c80bfd74b5c5dd6982bda51433f14a3f9d3645952bf3b1a719e",
+    "bytes": 812217,
+    "pages": 15,
+    "source_url": "https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf",
+    "version": "author-hosted copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        12
+      ],
+      "last_page_text_characters": 6721,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "karniadakis2021",
+    "title": "Physics-informed machine learning",
+    "authors": "Karniadakis, George Em and Kevrekidis, Ioannis G. and Lu, Lu and Perdikaris, Paris and Wang, Sifan and Yang, Liu",
+    "year": 2021,
+    "doi": "10.1038/s42254-021-00314-5",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/s42254-021-00314-5",
+    "topic": "scientific-ml",
+    "note": null,
+    "target_path": "pdfs/scientific-ml/Karniadakis_2021_PhysicsInformedMachineLearning.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "repository manuscript",
+        "url": "https://www.osti.gov/servlets/purl/2282016"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.osti.gov/servlets/purl/2282016",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/scientific-ml/Karniadakis_2021_PhysicsInformedMachineLearning.pdf",
+    "sha256": "5f28df0b345786d9c740ef6479daa5ed7de7faebe5dc9f35ad022706b86e557a",
+    "bytes": 2979574,
+    "pages": 20,
+    "source_url": "https://www.osti.gov/servlets/purl/2282016",
+    "version": "repository manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 5180,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "raissi2019",
+    "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+    "authors": "Raissi, M. and Perdikaris, P. and Karniadakis, G.E.",
+    "year": 2019,
+    "doi": "10.1016/j.jcp.2018.10.045",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+    "topic": "scientific-ml",
+    "note": "papers/raissi2019.md",
+    "target_path": "pdfs/scientific-ml/Raissi_2019_PhysicsInformedNeuralNetworks.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "institution-hosted version of record",
+        "url": "https://faculty.sites.iastate.edu/hliu/files/inline-files/PINN_RPK_2019_1.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/1711.10561"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://faculty.sites.iastate.edu/hliu/files/inline-files/PINN_RPK_2019_1.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/scientific-ml/Raissi_2019_PhysicsInformedNeuralNetworks.pdf",
+    "sha256": "d76375e7834b3381da5d53a4238378b5d5e5b63fb9f9e5fa7210a89f551a5a59",
+    "bytes": 6405891,
+    "pages": 22,
+    "source_url": "https://faculty.sites.iastate.edu/hliu/files/inline-files/PINN_RPK_2019_1.pdf",
+    "version": "institution-hosted version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        21
+      ],
+      "last_page_text_characters": 7284,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "cooley1965",
+    "title": "An algorithm for the machine calculation of complex Fourier series",
+    "authors": "Cooley, James W. and Tukey, John W.",
+    "year": 1965,
+    "doi": "10.1090/S0025-5718-1965-0178586-1",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1090/S0025-5718-1965-0178586-1",
+    "topic": "representation",
+    "note": null,
+    "target_path": "pdfs/representation/Cooley_1965_FFT.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "institution-hosted published scan",
+        "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf"
+      },
+      {
+        "version": "publisher copy",
+        "url": "https://www.ams.org/journals/mcom/1965-19-090/S0025-5718-1965-0178586-1/S0025-5718-1965-0178586-1.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.ams.org/journals/mcom/1965-19-090/S0025-5718-1965-0178586-1/S0025-5718-1965-0178586-1.pdf",
+        "outcome": "curl: (22) The requested URL returned error: 403"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/representation/Cooley_1965_FFT.pdf",
+    "sha256": "938bb2cedeff917b6fe9c08fe95b1a84a8a9f1c31e2b4e0e983dec3d63199d0d",
+    "bytes": 379739,
+    "pages": 5,
+    "source_url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
+    "version": "institution-hosted published scan",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 746,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "chen1995",
+    "title": "Universal approximation to nonlinear operators by neural networks with arbitrary activation functions and its application to dynamical systems",
+    "authors": "Tianping Chen and Hong Chen",
+    "year": 1995,
+    "doi": "10.1109/72.392253",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1109/72.392253",
+    "topic": "operators",
+    "note": null,
+    "target_path": "pdfs/operators/Chen_1995_UniversalOperatorApproximation.pdf",
+    "status": "manual",
+    "candidates": [
+      {
+        "version": "author-uploaded published copy",
+        "url": "https://www.researchgate.net/profile/Tianping_Chen/publication/3302007_Universal_approximation_to_nonlinear_operators_by_neural_networks_with_arbitrary_activation_functions_and_its_applications_to_dynamical_systems/links/5580152308aeea18b77a8dd0.pdf"
+      },
+      {
+        "version": "publisher PDF",
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=392253"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.researchgate.net/profile/Tianping_Chen/publication/3302007_Universal_approximation_to_nonlinear_operators_by_neural_networks_with_arbitrary_activation_functions_and_its_applications_to_dynamical_systems/links/5580152308aeea18b77a8dd0.pdf",
+        "outcome": "curl: (22) The requested URL returned error: 403"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=392253",
+        "outcome": "curl: (22) The requested URL returned error: 418"
+      }
+    ]
+  },
+  {
+    "key": "kovachki2023",
+    "title": "Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs",
+    "authors": "Kovachki, Nikola and Li, Zongyi and Liu, Burigede and Azizzadenesheli, Kamyar and Bhattacharya, Kaushik and Stuart, Andrew and Anandkumar, Anima",
+    "year": 2023,
+    "doi": null,
+    "arxiv": "2108.08481",
+    "primary_url": "https://www.jmlr.org/papers/v24/21-1524.html",
+    "topic": "operators",
+    "note": "papers/kovachki2023.md",
+    "target_path": "pdfs/operators/Kovachki_2023_NeuralOperator.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "version of record",
+        "url": "https://www.jmlr.org/papers/volume24/21-1524/21-1524.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2108.08481"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.jmlr.org/papers/volume24/21-1524/21-1524.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Kovachki_2023_NeuralOperator.pdf",
+    "sha256": "1120cf00b75d2fef61a6aa34831def4a84d10e7838339c5bfedb9eca459c7da2",
+    "bytes": 7533814,
+    "pages": 97,
+    "source_url": "https://www.jmlr.org/papers/volume24/21-1524/21-1524.pdf",
+    "version": "version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        60
+      ],
+      "last_page_text_characters": 394,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "li2021",
+    "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+    "authors": "Li, Zongyi and Kovachki, Nikola and Azizzadenesheli, Kamyar and Liu, Burigede and Bhattacharya, Kaushik and Stuart, Andrew and Anandkumar, Anima",
+    "year": 2021,
+    "doi": null,
+    "arxiv": "2010.08895",
+    "primary_url": "https://openreview.net/forum?id=c8P9NQVtmnO",
+    "topic": "operators",
+    "note": "papers/li2021.md",
+    "target_path": "pdfs/operators/Li_2021_FourierNeuralOperator.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference manuscript",
+        "url": "https://openreview.net/pdf?id=c8P9NQVtmnO"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2010.08895"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://openreview.net/pdf?id=c8P9NQVtmnO",
+        "outcome": "curl: (22) The requested URL returned error: 403"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2010.08895",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Li_2021_FourierNeuralOperator.pdf",
+    "sha256": "6cd2645d4a50d1a61a261529b33747c674d78851bdbe6993b0961f81a17dc6f2",
+    "bytes": 2436198,
+    "pages": 16,
+    "source_url": "https://arxiv.org/pdf/2010.08895",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        10
+      ],
+      "last_page_text_characters": 717,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2010.08895v3",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "lu2021",
+    "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+    "authors": "Lu, Lu and Jin, Pengzhan and Pang, Guofei and Zhang, Zhongqiang and Karniadakis, George Em",
+    "year": 2021,
+    "doi": "10.1038/s42256-021-00302-5",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/s42256-021-00302-5",
+    "topic": "operators",
+    "note": "papers/lu2021.md",
+    "target_path": "pdfs/operators/Lu_2021_DeepONet.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://www.nature.com/articles/s42256-021-00302-5.pdf"
+      },
+      {
+        "version": "arXiv v3 precursor",
+        "url": "https://arxiv.org/pdf/1910.03193v3"
+      },
+      {
+        "version": "faculty course copy of version of record",
+        "url": "https://aiichironakano.github.io/cs653/Lu-DeepONet-NMachineIntell21.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.nature.com/articles/s42256-021-00302-5.pdf",
+        "outcome": "identity or readability gate failed (title=True, authors=5/5, pages=21)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/1910.03193v3",
+        "outcome": "identity or readability gate failed (title=False, authors=3/5, pages=22)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://www.nature.com/articles/s42256-021-00302-5.pdf",
+        "outcome": "identity or readability gate failed (title=True, authors=5/5, pages=21, header=False, EOF=False)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/1910.03193v3",
+        "outcome": "identity or readability gate failed (title=False, authors=3/5, pages=22, header=True, EOF=True)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://aiichironakano.github.io/cs653/Lu-DeepONet-NMachineIntell21.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Lu_2021_DeepONet.pdf",
+    "sha256": "1aab1ef2236f2ba0888829aec87e786b4737289cb76b4dc138b26581a8381a14",
+    "bytes": 2178396,
+    "pages": 15,
+    "source_url": "https://aiichironakano.github.io/cs653/Lu-DeepONet-NMachineIntell21.pdf",
+    "version": "faculty course copy of version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        11
+      ],
+      "last_page_text_characters": 2641,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "li2024",
+    "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+    "authors": "Li, Zongyi and Zheng, Hongkai and Kovachki, Nikola and Jin, David and Chen, Haoxuan and Liu, Burigede and Azizzadenesheli, Kamyar and Anandkumar, Anima",
+    "year": 2024,
+    "doi": "10.1145/3648506",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1145/3648506",
+    "topic": "operators",
+    "note": null,
+    "target_path": "pdfs/operators/Li_2024_PINO.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2111.03794"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2111.03794",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Li_2024_PINO.pdf",
+    "sha256": "bc7fbaddfc6f87d5afeb8af7fe757d2224b30ff0d7e9e8f5be38495f46b9985d",
+    "bytes": 8382546,
+    "pages": 27,
+    "source_url": "https://arxiv.org/pdf/2111.03794",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        17
+      ],
+      "last_page_text_characters": 1614,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2111.03794v4",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "takamoto2022",
+    "title": "PDEBench: An Extensive Benchmark for Scientific Machine Learning",
+    "authors": "Takamoto, Makoto and Praditia, Timothy and Leiteritz, Raphael and Mackinlay, Daniel and Alesiani, Francesco and Pflüger, Dirk and Niepert, Mathias",
+    "year": 2022,
+    "doi": "10.52202/068431-0117",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.52202/068431-0117",
+    "topic": "benchmarks",
+    "note": null,
+    "target_path": "pdfs/benchmarks/Takamoto_2022_PDEBench.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2210.07182"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2210.07182",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/benchmarks/Takamoto_2022_PDEBench.pdf",
+    "sha256": "756882062e8e62f70ffdb4339b7f0824201783b336c876c873d83a89cf646386",
+    "bytes": 4047658,
+    "pages": 50,
+    "source_url": "https://arxiv.org/pdf/2210.07182",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        12
+      ],
+      "last_page_text_characters": 1528,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2210.07182v7",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "herde2024",
+    "title": "Poseidon: Efficient Foundation Models for PDEs",
+    "authors": "Herde, Maximilian and Raonić, Bogdan and Rohner, Tobias and Käppeli, Roger and Molinaro, Roberto and de Bézenac, Emmanuel and Mishra, Siddhartha",
+    "year": 2024,
+    "doi": "10.52202/079017-2311",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.52202/079017-2311",
+    "topic": "foundation-models",
+    "note": "papers/herde2024.md",
+    "target_path": "pdfs/foundation-models/Herde_2024_Poseidon.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv v2",
+        "url": "https://arxiv.org/pdf/2405.19101v2"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2405.19101v2",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/foundation-models/Herde_2024_Poseidon.pdf",
+    "sha256": "5fedecba785e35df0664692111a73702fe65b8f3c18cc4dcbc7060cd80fca74b",
+    "bytes": 12051738,
+    "pages": 93,
+    "source_url": "https://arxiv.org/pdf/2405.19101v2",
+    "version": "arXiv v2",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        11
+      ],
+      "last_page_text_characters": 286,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2405.19101v2",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "ohana2024",
+    "title": "The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning",
+    "authors": "Ohana, Ruben and McCabe, Michael and Meyer, Lucas and Morel, Rudy and Agocs, Fruzsina and Beneitez, Miguel and Berger, Marsha and Burkhart, Blakesley and Dalziel, Stuart and Fielding, Drummond and Fortunato, Daniel and Goldberg, Jared and Hirashima, Keiya and Jiang, Yan-Fei and Kerswell, Rich and Maddu, Suryanarayana and Miller, Jonah and Mukhopadhyay, Payel and Nixon, Stefan and Shen, Jeff and Watteaux, Romain and Blancard, Bruno and Rozet, François and Parker, Liam and Cranmer, Miles and Ho, Shirley",
+    "year": 2024,
+    "doi": "10.52202/079017-1430",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.52202/079017-1430",
+    "topic": "benchmarks",
+    "note": null,
+    "target_path": "pdfs/benchmarks/Ohana_2024_TheWell.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2412.00568"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2412.00568",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/benchmarks/Ohana_2024_TheWell.pdf",
+    "sha256": "df81b64b12bd4d74e01fe52b752ce9ec200fc25fbef990e456e49b2a0b0b9465",
+    "bytes": 5166003,
+    "pages": 49,
+    "source_url": "https://arxiv.org/pdf/2412.00568",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        11
+      ],
+      "last_page_text_characters": 2706,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2412.00568v3",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "nguyen2023",
+    "title": "ClimaX: A foundation model for weather and climate",
+    "authors": "Nguyen, Tung and Brandstetter, Johannes and Kapoor, Ashish and Gupta, Jayesh K. and Grover, Aditya",
+    "year": 2023,
+    "doi": null,
+    "arxiv": "2301.10343",
+    "primary_url": "https://proceedings.mlr.press/v202/nguyen23a.html",
+    "topic": "earth-system",
+    "note": "papers/nguyen2023.md",
+    "target_path": "pdfs/earth-system/Nguyen_2023_ClimaX.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "conference proceedings",
+        "url": "https://proceedings.mlr.press/v202/nguyen23a/nguyen23a.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2301.10343"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://proceedings.mlr.press/v202/nguyen23a/nguyen23a.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/earth-system/Nguyen_2023_ClimaX.pdf",
+    "sha256": "97c9241d466daa7a1de406072eb5221f4577486fdd30b38f804cd45f989f021f",
+    "bytes": 7375838,
+    "pages": 35,
+    "source_url": "https://proceedings.mlr.press/v202/nguyen23a/nguyen23a.pdf",
+    "version": "conference proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        10
+      ],
+      "last_page_text_characters": 515,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "lam2023",
+    "title": "Learning skillful medium-range global weather forecasting",
+    "authors": "Lam, Remi and Sanchez-Gonzalez, Alvaro and Willson, Matthew and Wirnsberger, Peter and Fortunato, Meire and Alet, Ferran and Ravuri, Suman and Ewalds, Timo and Eaton-Rosen, Zach and Hu, Weihua and Merose, Alexander and Hoyer, Stephan and Holland, George and Vinyals, Oriol and Stott, Jacklynn and Pritzel, Alexander and Mohamed, Shakir and Battaglia, Peter",
+    "year": 2023,
+    "doi": "10.1126/science.adi2336",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1126/science.adi2336",
+    "topic": "earth-system",
+    "note": null,
+    "target_path": "pdfs/earth-system/Lam_2023_GraphCast.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2212.12794"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2212.12794",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/earth-system/Lam_2023_GraphCast.pdf",
+    "sha256": "71ce5f63fb0b67955d38df35b766d9cd4ef27b4cd6188c7cbe4f9307b0e758c3",
+    "bytes": 39978933,
+    "pages": 102,
+    "source_url": "https://arxiv.org/pdf/2212.12794",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        11,
+        99
+      ],
+      "last_page_text_characters": 1871,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2212.12794v2",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "bodnar2025",
+    "title": "A foundation model for the Earth system",
+    "authors": "Bodnar, Cristian and Bruinsma, Wessel P. and Lucic, Ana and Stanley, Megan and Allen, Anna and Brandstetter, Johannes and Garvan, Patrick and Riechert, Maik and Weyn, Jonathan A. and Dong, Haiyu and Gupta, Jayesh K. and Thambiratnam, Kit and Archibald, Alexander T. and Wu, Chun-Chieh and Heider, Elizabeth and Welling, Max and Turner, Richard E. and Perdikaris, Paris",
+    "year": 2025,
+    "doi": "10.1038/s41586-025-09005-y",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/s41586-025-09005-y",
+    "topic": "earth-system",
+    "note": "papers/bodnar2025.md",
+    "target_path": "pdfs/earth-system/Bodnar_2025_Aurora.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://www.nature.com/articles/s41586-025-09005-y.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2405.13063"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.nature.com/articles/s41586-025-09005-y.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/earth-system/Bodnar_2025_Aurora.pdf",
+    "sha256": "66def5494ca66c3aa1bf1ad42c4501b1daa471e51ab887160e978fc8a8acd590",
+    "bytes": 8984386,
+    "pages": 14,
+    "source_url": "https://www.nature.com/articles/s41586-025-09005-y.pdf?error=cookies_not_supported&code=60f06062-2c3a-4031-beaf-9422f3bbf36e",
+    "version": "publisher copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 1407,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "price2025",
+    "title": "Probabilistic weather forecasting with machine learning",
+    "authors": "Price, Ilan and Sanchez-Gonzalez, Alvaro and Alet, Ferran and Andersson, Tom R. and El-Kadi, Andrew and Masters, Dominic and Ewalds, Timo and Stott, Jacklynn and Mohamed, Shakir and Battaglia, Peter and Lam, Remi and Willson, Matthew",
+    "year": 2025,
+    "doi": "10.1038/s41586-024-08252-9",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/s41586-024-08252-9",
+    "topic": "uncertainty",
+    "note": "papers/price2025.md",
+    "target_path": "pdfs/uncertainty/Price_2025_GenCast.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://www.nature.com/articles/s41586-024-08252-9.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2312.15796"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.nature.com/articles/s41586-024-08252-9.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/uncertainty/Price_2025_GenCast.pdf",
+    "sha256": "2af6b1493f3f357b68d5195bcae8d3c9578b8daed7dec02c1bb101c5f8eaedb7",
+    "bytes": 35657186,
+    "pages": 21,
+    "source_url": "https://www.nature.com/articles/s41586-024-08252-9.pdf?error=cookies_not_supported&code=f8c18d6e-c362-4787-94ba-83b6e622b37d",
+    "version": "publisher copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 1039,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "hersbach2020",
+    "title": "The ERA5 global reanalysis",
+    "authors": "Hersbach, Hans and Bell, Bill and Berrisford, Paul and Hirahara, Shoji and Horányi, András and Muñoz‐Sabater, Joaquín and Nicolas, Julien and Peubey, Carole and Radu, Raluca and Schepers, Dinand and Simmons, Adrian and Soci, Cornel and Abdalla, Saleh and Abellan, Xavier and Balsamo, Gianpaolo and Bechtold, Peter and Biavati, Gionata and Bidlot, Jean and Bonavita, Massimo and De Chiara, Giovanna and Dahlgren, Per and Dee, Dick and Diamantakis, Michail and Dragani, Rossana and Flemming, Johannes and Forbes, Richard and Fuentes, Manuel and Geer, Alan and Haimberger, Leo and Healy, Sean and Hogan, Robin J. and Hólm, Elías and Janisková, Marta and Keeley, Sarah and Laloyaux, Patrick and Lopez, Philippe and Lupu, Cristina and Radnoti, Gabor and de Rosnay, Patricia and Rozum, Iryna and Vamborg, Freja and Villaume, Sebastien and Thépaut, Jean‐Noël",
+    "year": 2020,
+    "doi": "10.1002/qj.3803",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1002/qj.3803",
+    "topic": "earth-system",
+    "note": null,
+    "target_path": "pdfs/earth-system/Hersbach_2020_ERA5.pdf",
+    "status": "manual",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1002/qj.3803"
+      },
+      {
+        "version": "institutional repository copy",
+        "url": "https://hdl.handle.net/11250/3283179"
+      },
+      {
+        "version": "publisher PDF",
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/qj.3803"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://hdl.handle.net/11250/3283179",
+        "outcome": "identity or readability gate failed (title=False, authors=0/43, pages=1)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1002/qj.3803",
+        "outcome": "curl: (22) The requested URL returned error: 403"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://hdl.handle.net/11250/3283179",
+        "outcome": "identity or readability gate failed (title=False, authors=0/43, pages=1, header=False, EOF=False)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/qj.3803",
+        "outcome": "curl: (22) The requested URL returned error: 403"
+      }
+    ]
+  },
+  {
+    "key": "kratzert2019",
+    "title": "Towards learning universal, regional, and local hydrological behaviors via machine learning applied to large-sample datasets",
+    "authors": "Kratzert, Frederik and Klotz, Daniel and Shalev, Guy and Klambauer, Günter and Hochreiter, Sepp and Nearing, Grey",
+    "year": 2019,
+    "doi": "10.5194/hess-23-5089-2019",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.5194/hess-23-5089-2019",
+    "topic": "hydrology",
+    "note": "papers/kratzert2019.md",
+    "target_path": "pdfs/hydrology/Kratzert_2019_RegionalHydrology.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "version of record",
+        "url": "https://hess.copernicus.org/articles/23/5089/2019/hess-23-5089-2019.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://hess.copernicus.org/articles/23/5089/2019/hess-23-5089-2019.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/hydrology/Kratzert_2019_RegionalHydrology.pdf",
+    "sha256": "0e0d9ff6f3f191a5e0ef7c2ce80c9ebff01c7b302766119c53656d0bbd0ab81e",
+    "bytes": 6542465,
+    "pages": 22,
+    "source_url": "https://hess.copernicus.org/articles/23/5089/2019/hess-23-5089-2019.pdf",
+    "version": "version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        20
+      ],
+      "last_page_text_characters": 2003,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "addor2017",
+    "title": "The CAMELS data set: catchment attributes and meteorology for large-sample studies",
+    "authors": "Addor, Nans and Newman, Andrew J. and Mizukami, Naoki and Clark, Martyn P.",
+    "year": 2017,
+    "doi": "10.5194/hess-21-5293-2017",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.5194/hess-21-5293-2017",
+    "topic": "hydrology",
+    "note": null,
+    "target_path": "pdfs/hydrology/Addor_2017_CAMELS.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "version of record",
+        "url": "https://hess.copernicus.org/articles/21/5293/2017/hess-21-5293-2017.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://hess.copernicus.org/articles/21/5293/2017/hess-21-5293-2017.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/hydrology/Addor_2017_CAMELS.pdf",
+    "sha256": "39e560d813722971573477fce5095f142740d175ab1a00ca44704181607c0394",
+    "bytes": 8972204,
+    "pages": 21,
+    "source_url": "https://hess.copernicus.org/articles/21/5293/2017/hess-21-5293-2017.pdf",
+    "version": "version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        4,
+        5,
+        8,
+        11,
+        12,
+        16,
+        18
+      ],
+      "last_page_text_characters": 2102,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "nearing2024",
+    "title": "Global prediction of extreme floods in ungauged watersheds",
+    "authors": "Nearing, Grey and Cohen, Deborah and Dube, Vusumuzi and Gauch, Martin and Gilon, Oren and Harrigan, Shaun and Hassidim, Avinatan and Klotz, Daniel and Kratzert, Frederik and Metzger, Asher and Nevo, Sella and Pappenberger, Florian and Prudhomme, Christel and Shalev, Guy and Shenzis, Shlomo and Tekalign, Tadele Yednkachw and Weitzner, Dana and Matias, Yossi",
+    "year": 2024,
+    "doi": "10.1038/s41586-024-07145-1",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/s41586-024-07145-1",
+    "topic": "hydrology",
+    "note": "papers/nearing2024.md",
+    "target_path": "pdfs/hydrology/Nearing_2024_UngaugedFloods.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://www.nature.com/articles/s41586-024-07145-1.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.nature.com/articles/s41586-024-07145-1.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/hydrology/Nearing_2024_UngaugedFloods.pdf",
+    "sha256": "b8bbc7eebf7b37985545209f5be3b151b88da61a9ca873119dbcdf70e681ad34",
+    "bytes": 5144819,
+    "pages": 18,
+    "source_url": "https://www.nature.com/articles/s41586-024-07145-1.pdf?error=cookies_not_supported&code=d81093bd-c55b-4a43-909d-a2b4b6ee7e06",
+    "version": "publisher copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 85,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "stuart2010",
+    "title": "Inverse problems: A Bayesian perspective",
+    "authors": "Stuart, A. M.",
+    "year": 2010,
+    "doi": "10.1017/S0962492910000061",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1017/S0962492910000061",
+    "topic": "uncertainty",
+    "note": "papers/stuart2010.md",
+    "target_path": "pdfs/uncertainty/Stuart_2010_BayesianInverseProblems.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "repository version of record",
+        "url": "https://authors.library.caltech.edu/71949/1/stuart15c.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://authors.library.caltech.edu/71949/1/stuart15c.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/uncertainty/Stuart_2010_BayesianInverseProblems.pdf",
+    "sha256": "b932b034d3d574f105e0a7fc48c5d14a7b4ba49151c1757805caa8f26598f2a4",
+    "bytes": 760057,
+    "pages": 110,
+    "source_url": "https://s3.us-west-2.amazonaws.com/caltechauthors/55/38/ae00-1ef5-40cb-94c6-1e9db53b9bb5/data?response-content-type=application%2Foctet-stream&response-content-disposition=attachment%3B%20filename%3Dstuart15c.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARCVIVNNAKP37N3MU%2F20261210%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261210T122519Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=1290e3d9f4ea2c73d04933796ec1db7716ec5dec8ca7d53d84181dce73b22451",
+    "version": "repository version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        2,
+        99
+      ],
+      "last_page_text_characters": 2496,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "gneiting2007",
+    "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+    "authors": "Gneiting, Tilmann and Raftery, Adrian E",
+    "year": 2007,
+    "doi": "10.1198/016214506000001437",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1198/016214506000001437",
+    "topic": "uncertainty",
+    "note": null,
+    "target_path": "pdfs/uncertainty/Gneiting_2007_ProperScoringRules.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "author-hosted copy",
+        "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/uncertainty/Gneiting_2007_ProperScoringRules.pdf",
+    "sha256": "d31a0c5f0ae8fec1a0a6544db5d056645b2d7296d71b44a2e8efb293c7d87ba2",
+    "bytes": 556804,
+    "pages": 20,
+    "source_url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+    "version": "author-hosted copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        18
+      ],
+      "last_page_text_characters": 8981,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "wunsch2021",
+    "title": "Groundwater level forecasting with artificial neural networks: a comparison of long short-term memory (LSTM), convolutional neural networks (CNNs), and non-linear autoregressive networks with exogenous input (NARX)",
+    "authors": "Wunsch, Andreas and Liesch, Tanja and Broda, Stefan",
+    "year": 2021,
+    "doi": "10.5194/hess-25-1671-2021",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.5194/hess-25-1671-2021",
+    "topic": "hydrology",
+    "note": "papers/wunsch2021.md",
+    "target_path": "pdfs/hydrology/Wunsch_2021_GroundwaterForecasting.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "version of record",
+        "url": "https://hess.copernicus.org/articles/25/1671/2021/hess-25-1671-2021.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://hess.copernicus.org/articles/25/1671/2021/hess-25-1671-2021.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/hydrology/Wunsch_2021_GroundwaterForecasting.pdf",
+    "sha256": "88d240dde3b4b0b0731c0efa5102170000d99015a8f8301b61e7de02bfcf1c11",
+    "bytes": 5056066,
+    "pages": 17,
+    "source_url": "https://hess.copernicus.org/articles/25/1671/2021/hess-25-1671-2021.pdf",
+    "version": "version of record",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        15
+      ],
+      "last_page_text_characters": 3405,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "mccabe2023",
+    "title": "Multiple Physics Pretraining for Spatiotemporal Surrogate Models",
+    "authors": "McCabe, Michael and Blancard, Bruno Régaldo-Saint and Parker, Liam Holden and Ohana, Ruben and Cranmer, Miles and Bietti, Alberto and Eickenberg, Michael and Golkar, Siavash and Krawezik, Geraud and Lanusse, Francois and Pettee, Mariel and Tesileanu, Tiberiu and Cho, Kyunghyun and Ho, Shirley",
+    "year": 2024,
+    "doi": "10.52202/079017-3791",
+    "arxiv": "2310.02994",
+    "primary_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d7cb9db5ade2db7814fbd01ee59f4c7b-Abstract.html",
+    "topic": "foundation-models",
+    "note": null,
+    "target_path": "pdfs/foundation-models/McCabe_2024_MultiplePhysicsPretraining.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "NeurIPS 2024 proceedings",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/d7cb9db5ade2db7814fbd01ee59f4c7b-Paper-Conference.pdf"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2310.02994"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2310.02994",
+        "outcome": "identity or readability gate failed (title=False, authors=14/14, pages=35)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/d7cb9db5ade2db7814fbd01ee59f4c7b-Paper-Conference.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/foundation-models/McCabe_2024_MultiplePhysicsPretraining.pdf",
+    "sha256": "47661de04057b8bfd18e716afe3af062131bae139b45571881ee6cad3a033623",
+    "bytes": 3145755,
+    "pages": 35,
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/d7cb9db5ade2db7814fbd01ee59f4c7b-Paper-Conference.pdf",
+    "version": "NeurIPS 2024 proceedings",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        11
+      ],
+      "last_page_text_characters": 1144,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "lanthaler2022",
+    "title": "Error estimates for DeepONets: a deep learning framework in infinite dimensions",
+    "authors": "Lanthaler, Samuel and Mishra, Siddhartha and Karniadakis, George E",
+    "year": 2022,
+    "doi": "10.1093/imatrm/tnac001",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1093/imatrm/tnac001",
+    "topic": "operators",
+    "note": null,
+    "target_path": "pdfs/operators/Lanthaler_2022_DeepONetErrorEstimates.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2102.09618"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2102.09618",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Lanthaler_2022_DeepONetErrorEstimates.pdf",
+    "sha256": "e4f2cf42574eddd3f372a1dee37b26547f98b9f013f270a5aaa738fe37191222",
+    "bytes": 1618603,
+    "pages": 123,
+    "source_url": "https://arxiv.org/pdf/2102.09618",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        68
+      ],
+      "last_page_text_characters": 1826,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2102.09618v3",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "langevin2017",
+    "title": "Documentation for the MODFLOW 6 Groundwater Flow Model",
+    "authors": "Langevin, Christian D. and Hughes, Joseph D. and Banta, Edward R. and Niswonger, Richard G. and Panday, Sorab and Provost, Alden M.",
+    "year": 2017,
+    "doi": "10.3133/tm6A55",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.3133/tm6A55",
+    "topic": "hydrology",
+    "note": null,
+    "target_path": "pdfs/hydrology/Langevin_2017_MODFLOW6.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "USGS report",
+        "url": "https://pubs.usgs.gov/tm/06/a55/tm6a55.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://pubs.usgs.gov/tm/06/a55/tm6a55.pdf",
+        "outcome": "identity or readability gate failed (title=True, authors=0/6, pages=197)"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://pubs.usgs.gov/tm/06/a55/tm6a55.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/hydrology/Langevin_2017_MODFLOW6.pdf",
+    "sha256": "7559c3e6fd150c88af22ff12fcabfbd53811d62164e00348103e0a1016a190bf",
+    "bytes": 16928930,
+    "pages": 197,
+    "source_url": "https://pubs.usgs.gov/tm/06/a55/tm6a55.pdf",
+    "version": "USGS report",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [],
+      "last_page_text_characters": 160,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "multioperator2025",
+    "title": "Towards a foundation model for partial differential equations: Multioperator learning and extrapolation",
+    "authors": "Sun, Jingmin and Liu, Yuxuan and Zhang, Zecheng and Schaeffer, Hayden",
+    "year": 2025,
+    "doi": "10.1103/PhysRevE.111.035304",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1103/PhysRevE.111.035304",
+    "topic": "operators",
+    "note": null,
+    "target_path": "pdfs/operators/Sun_2025_MultioperatorExtrapolation.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv v3",
+        "url": "https://arxiv.org/pdf/2404.12355v3"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2404.12355v3",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Sun_2025_MultioperatorExtrapolation.pdf",
+    "sha256": "04c2bc6da6697079cd4ba4f5e42b826f8e6e3571aabe1213cd5206dcd35e7fa3",
+    "bytes": 12597836,
+    "pages": 32,
+    "source_url": "https://arxiv.org/pdf/2404.12355v3",
+    "version": "arXiv v3",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        17
+      ],
+      "last_page_text_characters": 1437,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2404.12355v3",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "physicsdomains2025",
+    "title": "Towards a Foundation Model for Partial Differential Equations Across Physics Domains",
+    "authors": "Soares, Eduardo and Brazil, Emilio Vital and Shirasuna, Victor and de Carvalho, Breno W. S. R. and Malossi, Cristiano",
+    "year": 2025,
+    "doi": null,
+    "arxiv": "2511.21861",
+    "primary_url": "https://arxiv.org/abs/2511.21861",
+    "topic": "foundation-models",
+    "note": null,
+    "target_path": "pdfs/foundation-models/Soares_2025_PhysicsDomains.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2511.21861"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2511.21861",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/foundation-models/Soares_2025_PhysicsDomains.pdf",
+    "sha256": "c94c768d9b3eaa9026c15b73207fcd1c9a4118d10b6f87119c3eddc9ef7a2faa",
+    "bytes": 726805,
+    "pages": 8,
+    "source_url": "https://arxiv.org/pdf/2511.21861",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        7
+      ],
+      "last_page_text_characters": 3776,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2511.21861v1",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "physicsfinetune2026",
+    "title": "Physics-informed fine-tuning of foundation models for partial differential equations",
+    "authors": "Medvedev, Vlad and Armbruster, Leon and Straub, Christopher and Kruse, Georg and Rosskopf, Andreas",
+    "year": 2026,
+    "doi": null,
+    "arxiv": "2603.15431",
+    "primary_url": "https://arxiv.org/abs/2603.15431",
+    "topic": "scientific-ml",
+    "note": null,
+    "target_path": "pdfs/scientific-ml/Medvedev_2026_PhysicsInformedFineTuning.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2603.15431"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://arxiv.org/pdf/2603.15431",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/scientific-ml/Medvedev_2026_PhysicsInformedFineTuning.pdf",
+    "sha256": "183fa0e96d4561a9a36f422ecc6faae32b6c6840d2b01914687579307c969366",
+    "bytes": 6603762,
+    "pages": 12,
+    "source_url": "https://arxiv.org/pdf/2603.15431",
+    "version": "arXiv manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        10
+      ],
+      "last_page_text_characters": 1001,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": "2603.15431v1",
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "earthdata2026",
+    "title": "A harmonised dataset for Earth system foundation models",
+    "authors": "Rodriguez-Pardo, Carlos and Tavoni, Massimo",
+    "year": 2026,
+    "doi": "10.1038/s41597-026-07913-w",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1038/s41597-026-07913-w",
+    "topic": "earth-system",
+    "note": null,
+    "target_path": "pdfs/earth-system/RodriguezPardo_2026_HarmonisedEarthDataset.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://www.nature.com/articles/s41597-026-07913-w.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.nature.com/articles/s41597-026-07913-w.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/earth-system/Rodriguezpardo_2026_HarmonisedEarthDataset.pdf",
+    "sha256": "ac4ad80677cdc9b00d04fc1d253cae33eb77d3feb4b9f62b5736459a31f4f6e6",
+    "bytes": 2243078,
+    "pages": 15,
+    "source_url": "https://www.nature.com/articles/s41597-026-07913-w.pdf?error=cookies_not_supported&code=d44151a2-b96c-4adb-81a3-f9bfe61134e1",
+    "version": "publisher copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        13
+      ],
+      "last_page_text_characters": 3569,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "gwreview2026",
+    "title": "Physics-informed neural networks for groundwater: evidence, limits, and a roadmap",
+    "authors": "Ma, Qingshan and Gong, Qixin and Ge, Weiya and Jing, Miao and Guo, Fei and Butscher, Christoph and Taher Dang Koo, Reza",
+    "year": 2026,
+    "doi": "10.1007/s12665-026-12866-9",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1007/s12665-026-12866-9",
+    "topic": "hydrology",
+    "note": null,
+    "target_path": "pdfs/hydrology/Ma_2026_GroundwaterPINNs.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "publisher copy",
+        "url": "https://link.springer.com/content/pdf/10.1007/s12665-026-12866-9.pdf"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://link.springer.com/content/pdf/10.1007/s12665-026-12866-9.pdf",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/hydrology/Ma_2026_GroundwaterPINNs.pdf",
+    "sha256": "56371d330920c54e5982752b1f6982cbfa148bbae988466c00195744612b94e8",
+    "bytes": 3712072,
+    "pages": 18,
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s12665-026-12866-9.pdf?error=cookies_not_supported&code=4583f9fe-b845-4efc-8421-4ba260be6181",
+    "version": "publisher copy",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        15
+      ],
+      "last_page_text_characters": 2657,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  },
+  {
+    "key": "lu2022fair",
+    "title": "A comprehensive and fair comparison of two neural operators (with practical extensions) based on FAIR data",
+    "authors": "Lu, Lu and Meng, Xuhui and Cai, Shengze and Mao, Zhiping and Goswami, Somdatta and Zhang, Zhongqiang and Karniadakis, George Em",
+    "year": 2022,
+    "doi": "10.1016/j.cma.2022.114778",
+    "arxiv": null,
+    "primary_url": "https://doi.org/10.1016/j.cma.2022.114778",
+    "topic": "operators",
+    "note": null,
+    "target_path": "pdfs/operators/Lu_2022_FairOperatorComparison.pdf",
+    "status": "verified",
+    "candidates": [
+      {
+        "version": "accepted manuscript",
+        "url": "https://www.osti.gov/servlets/purl/1976975"
+      },
+      {
+        "version": "arXiv manuscript",
+        "url": "https://arxiv.org/pdf/2111.05512"
+      }
+    ],
+    "attempts": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.osti.gov/servlets/purl/1976975",
+        "outcome": "verified"
+      }
+    ],
+    "file": "pdfs/operators/Lu_2022_FairOperatorComparison.pdf",
+    "sha256": "3580ce05f6a3b006e36f3f06eb961c8dc3552ceaee99eb09698675162eae0ae9",
+    "bytes": 3739224,
+    "pages": 39,
+    "source_url": "https://www.osti.gov/servlets/purl/1976975",
+    "version": "accepted manuscript",
+    "checks": "Title and all named bibliography surnames in opening pages; all-page text extraction, sample render, page count and PDF EOF; SHA-256. Editorial completeness and version comparison are separate QA.",
+    "full_text_indicators": {
+      "reference_heading_pdf_pages": [
+        35
+      ],
+      "last_page_text_characters": 2154,
+      "pages_without_extracted_text": [],
+      "arxiv_stamp": null,
+      "editorial_review": "Partial. Retained PDF passes structural readability checks. Independent comparison against publisher extent and supplements is logged where performed."
+    }
+  }
+]

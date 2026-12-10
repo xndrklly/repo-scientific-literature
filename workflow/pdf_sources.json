@@ -1,0 +1,342 @@
+{
+  "lecun2015": [
+    "representation",
+    "DeepLearning",
+    [
+      "author-hosted copy",
+      "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+    ]
+  ],
+  "hinton2006": [
+    "representation",
+    "DimensionalityReduction",
+    [
+      "author-hosted copy",
+      "https://www.cs.toronto.edu/~hinton/absps/science.pdf"
+    ]
+  ],
+  "bahdanau2015": [
+    "representation",
+    "NeuralMachineTranslation"
+  ],
+  "vaswani2017": [
+    "representation",
+    "AttentionIsAllYouNeed",
+    [
+      "conference proceedings",
+      "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+    ]
+  ],
+  "devlin2019": [
+    "representation",
+    "BERT",
+    [
+      "conference proceedings",
+      "https://aclanthology.org/N19-1423.pdf"
+    ]
+  ],
+  "chen2020": [
+    "representation",
+    "SimCLR",
+    [
+      "conference proceedings",
+      "https://proceedings.mlr.press/v119/chen20j/chen20j.pdf"
+    ]
+  ],
+  "he2022": [
+    "representation",
+    "MaskedAutoencoders",
+    [
+      "conference proceedings",
+      "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf"
+    ]
+  ],
+  "bommasani2021": [
+    "foundation-models",
+    "FoundationModels",
+    [
+      "arXiv v3",
+      "https://arxiv.org/pdf/2108.07258v3"
+    ]
+  ],
+  "brown2020": [
+    "foundation-models",
+    "FewShotLanguageModels",
+    [
+      "conference proceedings",
+      "https://proceedings.neurips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf"
+    ]
+  ],
+  "hoffmann2022": [
+    "foundation-models",
+    "ComputeOptimalLanguageModels"
+  ],
+  "pan2010": [
+    "representation",
+    "TransferLearningSurvey",
+    [
+      "author-hosted manuscript",
+      "https://www.cse.cuhk.edu.hk/~sinnopan/publications/TLsurvey_0822.pdf"
+    ],
+    [
+      "author-hosted copy",
+      "https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf"
+    ]
+  ],
+  "karniadakis2021": [
+    "scientific-ml",
+    "PhysicsInformedMachineLearning",
+    [
+      "repository manuscript",
+      "https://www.osti.gov/servlets/purl/2282016"
+    ]
+  ],
+  "raissi2019": [
+    "scientific-ml",
+    "PhysicsInformedNeuralNetworks",
+    [
+      "institution-hosted version of record",
+      "https://faculty.sites.iastate.edu/hliu/files/inline-files/PINN_RPK_2019_1.pdf"
+    ]
+  ],
+  "cooley1965": [
+    "representation",
+    "FFT",
+    [
+      "institution-hosted published scan",
+      "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf"
+    ],
+    [
+      "publisher copy",
+      "https://www.ams.org/journals/mcom/1965-19-090/S0025-5718-1965-0178586-1/S0025-5718-1965-0178586-1.pdf"
+    ]
+  ],
+  "chen1995": [
+    "operators",
+    "UniversalOperatorApproximation",
+    [
+      "author-uploaded published copy",
+      "https://www.researchgate.net/profile/Tianping_Chen/publication/3302007_Universal_approximation_to_nonlinear_operators_by_neural_networks_with_arbitrary_activation_functions_and_its_applications_to_dynamical_systems/links/5580152308aeea18b77a8dd0.pdf"
+    ],
+    [
+      "publisher PDF",
+      "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=392253"
+    ]
+  ],
+  "kovachki2023": [
+    "operators",
+    "NeuralOperator",
+    [
+      "version of record",
+      "https://www.jmlr.org/papers/volume24/21-1524/21-1524.pdf"
+    ]
+  ],
+  "li2021": [
+    "operators",
+    "FourierNeuralOperator",
+    [
+      "conference manuscript",
+      "https://openreview.net/pdf?id=c8P9NQVtmnO"
+    ]
+  ],
+  "lu2021": [
+    "operators",
+    "DeepONet",
+    [
+      "publisher copy",
+      "https://www.nature.com/articles/s42256-021-00302-5.pdf"
+    ],
+    [
+      "arXiv v3 precursor",
+      "https://arxiv.org/pdf/1910.03193v3"
+    ],
+    [
+      "faculty course copy of version of record",
+      "https://aiichironakano.github.io/cs653/Lu-DeepONet-NMachineIntell21.pdf"
+    ]
+  ],
+  "li2024": [
+    "operators",
+    "PINO"
+  ],
+  "takamoto2022": [
+    "benchmarks",
+    "PDEBench"
+  ],
+  "herde2024": [
+    "foundation-models",
+    "Poseidon",
+    [
+      "arXiv v2",
+      "https://arxiv.org/pdf/2405.19101v2"
+    ]
+  ],
+  "ohana2024": [
+    "benchmarks",
+    "TheWell"
+  ],
+  "nguyen2023": [
+    "earth-system",
+    "ClimaX",
+    [
+      "conference proceedings",
+      "https://proceedings.mlr.press/v202/nguyen23a/nguyen23a.pdf"
+    ]
+  ],
+  "lam2023": [
+    "earth-system",
+    "GraphCast"
+  ],
+  "bodnar2025": [
+    "earth-system",
+    "Aurora",
+    [
+      "publisher copy",
+      "https://www.nature.com/articles/s41586-025-09005-y.pdf"
+    ],
+    [
+      "arXiv manuscript",
+      "https://arxiv.org/pdf/2405.13063"
+    ]
+  ],
+  "price2025": [
+    "uncertainty",
+    "GenCast",
+    [
+      "publisher copy",
+      "https://www.nature.com/articles/s41586-024-08252-9.pdf"
+    ],
+    [
+      "arXiv manuscript",
+      "https://arxiv.org/pdf/2312.15796"
+    ]
+  ],
+  "hersbach2020": [
+    "earth-system",
+    "ERA5",
+    [
+      "publisher copy",
+      "https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1002/qj.3803"
+    ],
+    [
+      "institutional repository copy",
+      "https://hdl.handle.net/11250/3283179"
+    ],
+    [
+      "publisher PDF",
+      "https://onlinelibrary.wiley.com/doi/pdf/10.1002/qj.3803"
+    ]
+  ],
+  "kratzert2019": [
+    "hydrology",
+    "RegionalHydrology",
+    [
+      "version of record",
+      "https://hess.copernicus.org/articles/23/5089/2019/hess-23-5089-2019.pdf"
+    ]
+  ],
+  "addor2017": [
+    "hydrology",
+    "CAMELS",
+    [
+      "version of record",
+      "https://hess.copernicus.org/articles/21/5293/2017/hess-21-5293-2017.pdf"
+    ]
+  ],
+  "nearing2024": [
+    "hydrology",
+    "UngaugedFloods",
+    [
+      "publisher copy",
+      "https://www.nature.com/articles/s41586-024-07145-1.pdf"
+    ]
+  ],
+  "stuart2010": [
+    "uncertainty",
+    "BayesianInverseProblems",
+    [
+      "repository version of record",
+      "https://authors.library.caltech.edu/71949/1/stuart15c.pdf"
+    ]
+  ],
+  "gneiting2007": [
+    "uncertainty",
+    "ProperScoringRules",
+    [
+      "author-hosted copy",
+      "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf"
+    ]
+  ],
+  "wunsch2021": [
+    "hydrology",
+    "GroundwaterForecasting",
+    [
+      "version of record",
+      "https://hess.copernicus.org/articles/25/1671/2021/hess-25-1671-2021.pdf"
+    ]
+  ],
+  "mccabe2023": [
+    "foundation-models",
+    "MultiplePhysicsPretraining",
+    [
+      "NeurIPS 2024 proceedings",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/file/d7cb9db5ade2db7814fbd01ee59f4c7b-Paper-Conference.pdf"
+    ]
+  ],
+  "lanthaler2022": [
+    "operators",
+    "DeepONetErrorEstimates"
+  ],
+  "langevin2017": [
+    "hydrology",
+    "MODFLOW6",
+    [
+      "USGS report",
+      "https://pubs.usgs.gov/tm/06/a55/tm6a55.pdf"
+    ]
+  ],
+  "multioperator2025": [
+    "operators",
+    "MultioperatorExtrapolation",
+    [
+      "arXiv v3",
+      "https://arxiv.org/pdf/2404.12355v3"
+    ]
+  ],
+  "physicsdomains2025": [
+    "foundation-models",
+    "PhysicsDomains"
+  ],
+  "physicsfinetune2026": [
+    "scientific-ml",
+    "PhysicsInformedFineTuning"
+  ],
+  "earthdata2026": [
+    "earth-system",
+    "HarmonisedEarthDataset",
+    [
+      "publisher copy",
+      "https://www.nature.com/articles/s41597-026-07913-w.pdf"
+    ]
+  ],
+  "gwreview2026": [
+    "hydrology",
+    "GroundwaterPINNs",
+    [
+      "publisher copy",
+      "https://link.springer.com/content/pdf/10.1007/s12665-026-12866-9.pdf"
+    ]
+  ],
+  "lu2022fair": [
+    "operators",
+    "FairOperatorComparison",
+    [
+      "accepted manuscript",
+      "https://www.osti.gov/servlets/purl/1976975"
+    ],
+    [
+      "arXiv manuscript",
+      "https://arxiv.org/pdf/2111.05512"
+    ]
+  ]
+}
